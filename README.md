@@ -1,35 +1,79 @@
 <p align="center">
   <a href="https://goodfirstissue.dev" target="_blank">
-    <img src="public/readme-logo.svg">
+    <img src="public/readme-logo.svg" alt="Good First Issue Logo" width="180">
   </a>
 </p>
+
+<h1 align="center">Good First Issue</h1>
+
+<p align="center">
+  Helping developers make their first open-source contribution 🚀
+</p>
+
 <hr>
 
-Welcome! 👋🏼
+## 👋 Welcome
 
-**Good First Issue** is an initiative to curate easy pickings from popular projects, so developers who've never contributed to open-source can get started quickly.
+**Good First Issue** is an initiative to curate beginner-friendly issues from popular open-source projects. It helps new contributors take their first step into the world of open source without feeling overwhelmed.
 
-Open-source maintainers are always looking to get more people involved, but new developers generally think it's challenging to become a contributor. We believe getting developers to fix super-easy issues removes the barrier for future contributions. This is why Good First Issue exists.
+Many developers want to contribute but often feel it's too complex to begin. By highlighting simple and approachable issues, this platform lowers the barrier and builds confidence for future contributions.
 
-## Adding a new project  This is awesome project
+---
 
-You're welcome to add a new project to Good First Issue, and we encourage all projects &mdash; old and new, big and small.
+## ✨ Why This Project?
 
-**[Submit your repository via this form](https://docs.google.com/forms/d/e/1FAIpQLSfHSt8UHvACokWv8uwiImidTIhuSCAUXnvSGs-TULshdLl9Qw/viewform?usp=header)**
+* 🧠 Makes open-source easier for beginners
+* 🔍 Curates verified beginner-friendly issues
+* 🤝 Connects contributors with active projects
+* 🚀 Encourages consistent contributions
 
-To maintain the quality of projects in Good First Issue, please make sure your GitHub repository meets the following criteria:
+---
 
-| Requirement | Description |
-|-------------|-------------|
-| Good First Issues | At least 3 open issues with beginner-friendly labels (`good first issue`, `beginner`, `easy`, `help wanted`, etc.) |
-| Contributors | At least 10 contributors |
-| README.md | Detailed setup instructions |
-| CONTRIBUTING.md | Guidelines for new contributors |
-| Active Maintenance | Recent commits and activity |
-| License | Valid open source license |
+## ➕ Adding a New Project
 
-Once your submission is reviewed and approved, it will be added to [goodfirstissue.dev](https://goodfirstissue.dev/).
+We welcome contributions from everyone! You can add your repository to help others get started.
 
-## Contributing
+👉 **Submit your project here:**
+https://docs.google.com/forms/d/e/1FAIpQLSfHSt8UHvACokWv8uwiImidTIhuSCAUXnvSGs-TULshdLl9Qw/viewform
 
-Want to contribute? See [CONTRIBUTING.md](CONTRIBUTING.md) for setup instructions and guidelines.
+---
+
+### 📌 Requirements
+
+To maintain quality, your repository must meet the following criteria:
+
+| Requirement           | Description                                                           |
+| --------------------- | --------------------------------------------------------------------- |
+| 🟢 Good First Issues  | Minimum 3 beginner-friendly issues (`good first issue`, `easy`, etc.) |
+| 👥 Contributors       | At least 10 contributors                                              |
+| 📄 README.md          | Clear setup instructions                                              |
+| 🤝 CONTRIBUTING.md    | Contribution guidelines                                               |
+| 🔄 Active Maintenance | Recent commits & activity                                             |
+| ⚖️ License            | Valid open-source license                                             |
+
+---
+
+## 🤝 Contributing
+
+Want to contribute to this project?
+
+1. Fork the repository
+2. Create a new branch
+3. Make your changes
+4. Submit a Pull Request
+
+📄 For detailed guidelines, check: `CONTRIBUTING.md`
+
+---
+
+## 🌐 Website
+
+Explore all beginner-friendly issues here:
+👉 https://goodfirstissue.dev/
+
+---
+
+## 💡 Final Note
+
+Every big developer started with a small contribution.
+Start yours today 💙
