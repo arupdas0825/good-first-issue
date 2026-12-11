@@ -1,4 +1,3 @@
-.ONESHELL:
 pre-build:
 	uv sync --all-extras
 
